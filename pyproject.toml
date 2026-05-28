@@ -1,0 +1,19 @@
+[project]
+name = "sell-signal-monitor"
+version = "0.1.0"
+description = "Monitor macro/energy sell signals against an embedded thesis and alert only on substance."
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "anthropic>=0.40.0",
+    "feedparser>=6.0.10",
+    "fredapi>=0.5.0",
+    "pydantic>=2.5.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "yfinance>=0.2.40",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]

@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.local
+
+# State / logs
+monitor_state.db
+monitor_state.db-journal
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Tooling
+.idea/
+.vscode/
